@@ -9,7 +9,11 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Python 3.9 is the documented floor (INSTALL.md) and is past end-of-life: actions/python-versions publishes
+    # no 3.9 build for Ubuntu 26.04, so `ubuntu-latest` can no longer set it up. That one leg stays on the newest
+    # image that still has a build; every other leg keeps tracking `ubuntu-latest`. The job names (and therefore
+    # the required checks) are unchanged. Raising the supported floor is a separate decision.
+    runs-on: ${{ matrix.python-version == '3.9' && 'ubuntu-24.04' || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
