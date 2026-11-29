@@ -4,7 +4,7 @@ This package lets a **human** judge add an independent, **blind** relevance pass
 BM25 default-ranking gate (ADR 0007 §9). It exists so the gate can rest on a human inter-annotator
 agreement (κ), not only the disclosed *provisional model-judge* κ already recorded (see
 [`docs/benchmarks/retrieval-v1.md`](../../retrieval-v1.md) and the
-[BM25 gate decision issue](https://github.com/F-e-u-e-r/religion-council/issues/42)).
+[BM25 gate decision issue](https://github.com/S-E-C-C/worldwide-council/issues/42)).
 
 The companion file is `retrieval-v1-human-blind-template.json` — the frozen 110-item pool with empty
 `label` slots.
